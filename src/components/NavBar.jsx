@@ -8,7 +8,7 @@ function NavBar() {
         <nav className="navbar">
 
             <div className="navbar-brand">
-                <Link to="/">Movie App</Link>
+                <Link to="/">ReelNest</Link>
             </div>
 
             <div className="navbar-links">
